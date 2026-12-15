@@ -1,0 +1,12 @@
+ANALISE DE PRs - TELA (Tkinter)
+
+1. Instale o Python 3 (python.org), marcando "Add python.exe to PATH".
+2. Abra o SAP GUI e faca login.
+3. De dois cliques em abrir-tela.bat.
+   Na primeira vez ele instala pandas, openpyxl e pywin32.
+4. Escolha o plano (FC = 5E1, EA = 5E2, BP = O + ano) e o ano, o Excel
+   das PRs e a pasta onde os TXTs do SAP serao salvos, e clique em
+   "Rodar analise". O andamento aparece na propria tela.
+
+Atencao: o Excel escolhido e sobrescrito com os resultados.
+Se o analise_pr.py mudar, troque o arquivo nesta pasta.

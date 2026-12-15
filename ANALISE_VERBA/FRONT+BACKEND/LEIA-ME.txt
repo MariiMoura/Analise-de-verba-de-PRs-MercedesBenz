@@ -1,0 +1,17 @@
+Análise de PRs — Tela Windows (Tkinter)
+
+Como usar:
+1. Extraia esta pasta no seu computador.
+2. Deixe o SAP GUI aberto e logado.
+3. Dê dois cliques em abrir-tela.bat (ou rode: python tela.py).
+
+O que a versão atual faz:
+- Botões FC (envia 5E1), EA (envia 5E2) e BP (envia O + 2 últimos dígitos do ano), todos com campo para escolher o ano (4 dígitos).
+- Janela adaptável ao tamanho do monitor, com rolagem automática e preenchimento total ao maximizar.
+- PRs tipo A (XXXA): grava "PR Projetos, tipo A" direto, sem abrir o SAP.
+- PRs tipo G (XXXG): 620 em lote com os Centros de Custo da planilha e o grupo de classes R5001-021. Saldo = Plano - Real. Grava "PR manutenção, com verba" ou "PR manutenção, sem verba".
+- PRs sem Internal Order: 620 em lote com Centro de Custo e Classe de Custo da planilha. Saldo = Plano - Real - Compromisso.
+- PRs com IO: ME53N, norma de apropriação e 999 (com o Grupo de classes de custo apagado). Saldo = Plano - Real.
+- Regra de saldo: aprova quando o saldo é >= 0. O valor da PR não entra na conta.
+
+Detalhes no README.md desta pasta.
