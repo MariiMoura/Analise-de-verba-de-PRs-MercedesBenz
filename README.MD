@@ -67,7 +67,7 @@ The script can also run without the screen: edit `VERSAO_PLANO`, `ANO_PLANO`, `A
 ## 🖼️ Application Interface
 
 <p align="center">
-  <img src="./IMG/main_screen.png" width="600" alt="PR Analysis main screen with the plan buttons FC, EA and BP, the year field, the Excel file and the TXT folder">
+  <img src="ANALISE_VERBA/IMG/main_screen.png" width="600" alt="PR Analysis main screen with the plan buttons FC, EA and BP, the year field, the Excel file and the TXT folder">
 </p>
 
 | Step | Field | What it does |
