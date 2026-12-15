@@ -1,7 +1,7 @@
 # 🚛 PR Analysis - Daimler Truck Budget Tool
 
 <p align="center">
-  <img src="./IMG/cabecalho.png" alt="Daimler Truck-branded project header with a professional blue and white automotive theme, presenting the PR Analysis budget tool">
+  <img src="ANALISE_VERBA/IMG/cabecalho.png" alt="Daimler Truck-branded project header with a professional blue and white automotive theme, presenting the PR Analysis budget tool">
 </p>
 
 <p align="center">
